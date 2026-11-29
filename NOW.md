@@ -1,7 +1,7 @@
 ---
 repo: krishanraja/fractionl-circle
 product: Circle by Fractionl
-as_of: 2026-11-28
+as_of: 2026-11-29
 head: 2b59b06
 lifecycle: dormant
 production_url: https://circle.fractionl.ai
