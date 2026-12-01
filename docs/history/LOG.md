@@ -5,6 +5,11 @@ NOW.md) and by humans doing the same job by hand. Nothing in this file
 describes current behaviour; NOW.md and the state doc do. This repo's archive
 is `docs/_archive/`; this log indexes it. `docs/history/` holds only this file.
 
+## 2026-12-01
+
+- rolled from NOW.md: 2026-10-31 **Canon block resynced twice more, no product change** (PRs #172, #173, #174, `287f0c7`). The block in `AGENTS.md` moved through canon releases up to v2026.10.30.1. Only the text between the krish-canon markers changed; `src/`, Supabase and pricing did not, and the lifecycle stays `dormant`.
+- stamped at `2b59b06`: no non-steward commits since. `NOW.md` `as_of` moved to 2026-12-01. The North Star check (2026-10-23) is 39 days old against a limit of 7; the steward never writes `holds`, so it stays for a session that re-reads the North Star.
+
 ## 2026-11-28
 
 - rolled from NOW.md: 2026-10-28 **Closeout hook and canon block refreshed, no product change** (PRs #166 and #171, `9e24f5d`, `749fd5e`). The canon block in `AGENTS.md` moved to release v2026.10.27.2, and the repository-administration publisher updated `.claude/hooks/harness-closeout.mjs` and `.github/workflows/harness-repository-context.yml`. `src/`, Supabase and pricing did not change; the lifecycle stays `dormant`.
