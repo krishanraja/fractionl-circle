@@ -5,6 +5,11 @@ NOW.md) and by humans doing the same job by hand. Nothing in this file
 describes current behaviour; NOW.md and the state doc do. This repo's archive
 is `docs/_archive/`; this log indexes it. `docs/history/` holds only this file.
 
+## 2026-12-19
+
+- rolled from NOW.md: 2026-11-18 **Canon block resynced, no product change** (PR #177, `bf60227`). The block in `AGENTS.md` moved to canon release v2026.11.15.2 again. Only the text between the krish-canon markers changed; `src/`, Supabase and pricing did not, and the lifecycle stays `dormant`.
+- stamped at `2b59b06`: no non-steward commits since. `NOW.md` `as_of` moved to 2026-12-19. The North Star check (2026-10-23) is 57 days old against a limit of 7; the steward never writes `holds`, so it stays for a session that re-reads the North Star.
+
 ## 2026-12-01
 
 - rolled from NOW.md: 2026-10-31 **Canon block resynced twice more, no product change** (PRs #172, #173, #174, `287f0c7`). The block in `AGENTS.md` moved through canon releases up to v2026.10.30.1. Only the text between the krish-canon markers changed; `src/`, Supabase and pricing did not, and the lifecycle stays `dormant`.
