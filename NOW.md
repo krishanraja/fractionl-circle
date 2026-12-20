@@ -1,7 +1,7 @@
 ---
 repo: krishanraja/fractionl-circle
 product: Circle by Fractionl
-as_of: 2026-12-19
+as_of: 2026-12-20
 head: 2b59b06
 lifecycle: dormant
 production_url: https://circle.fractionl.ai
@@ -29,7 +29,7 @@ Circle's own buyer hypothesis is the fractional executive or independent operato
 
 Angle a writer can use: "the network tool I built for myself, and what it taught me about stopping": a personal-network product, built solo with AI, verified in production, left honestly parked. Objection it answers: "AI-built software is a demo that falls over." Here is one that ran, was verified route by route, and is still serving.
 
-## Where it is right now (as of 2026-12-19)
+## Where it is right now (as of 2026-12-20)
 
 <!-- north-star-state {"week_of": "2026-10-26", "week_target": 10, "current": null, "current_as_of": null, "current_source": null, "urgency": null, "urgency_reason": "paused by Krish"} --> **North Star number: paused.** Circle is dormant. If Krish wakes it, the ladder is redrawn from that week to 1,000 within three months.
 
@@ -46,7 +46,6 @@ Angle a writer can use: "the network tool I built for myself, and what it taught
 
 - 2026-11-24 **The Monday brief is stopped in code while Circle is dormant** (PR #180, `2b59b06`). The commit body: `cron-warm-digest` "now returns without sending unless CIRCLE_MONDAY_BRIEF is set to 'on', and cron_setup.sql no longer schedules it. Takes effect when the function is deployed, or at once by running select cron.unschedule('cron-warm-digest'); in Circle's SQL editor." Ruling (Krish, 2026-11-24): stop the Circle Monday brief in code. Whether the function is deployed and the job unscheduled in production is not verified here. `src/` and pricing did not change.
 - 2026-11-24 **Canon block resynced, no product change** (PR #179, `3787e0c`). The block in `AGENTS.md` moved to canon release v2026.11.23.2. Only the text between the krish-canon markers changed.
-- 2026-11-19 **Canon block resynced, no product change** (PR #178, `3aab15e`). The block in `AGENTS.md` moved to canon release v2026.11.18.7. Only the text between the krish-canon markers changed; `src/`, Supabase and pricing did not, and the lifecycle stays `dormant`.
 
 
 ## What is next and what is waiting on Krish
