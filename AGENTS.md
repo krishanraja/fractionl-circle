@@ -14,6 +14,8 @@ This repository's North Star is [`docs/NORTH_STAR.md`](docs/NORTH_STAR.md): an a
 
 Read `NOW.md` first.
 
+**Circle is dormant.** Keep it accurate and leave the product alone: no feature work, sends or roadmap until Krish says it is resuming. `NOW.md` holds the open decision. The outcome it would serve if it wakes, useful recalls a week, is in `docs/NORTH_STAR.md`.
+
 Rules: `AGENT_BRIEFING.md`, `docs/DELIVERY_STATE.md`.
 
 <!-- krish-canon:start release=v2026.11.23.2 sha=d26dfe3a9f9a rendered=2026-11-24 -->

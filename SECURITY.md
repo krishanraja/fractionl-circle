@@ -1,10 +1,10 @@
 # Security Policy - Circle
 
-Last reviewed: 2026-08-16.
+Last reviewed: 2026-08-16. Reporting address corrected: 2026-12-21.
 
 ## Reporting a vulnerability
 
-Email **security@fractionl.ai** with steps to reproduce and likely impact. We aim to acknowledge a report within two business days. Do not disclose publicly before the team has had a reasonable chance to remediate. See `/.well-known/security.txt` when available.
+Email **hello@krishraja.com** with steps to reproduce and likely impact. We aim to acknowledge a report within two business days. Do not disclose publicly before the team has had a reasonable chance to remediate. `/.well-known/security.txt` still names `security@fractionl.ai`; do not use it, because `fractionl.ai` receives no mail (no MX record on 2026-12-21).
 
 ## Supported surface
 

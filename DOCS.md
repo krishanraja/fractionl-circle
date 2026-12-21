@@ -1,6 +1,6 @@
 # Circle contributor and operator guide
 
-Last reviewed: 2026-09-09.
+Last reviewed: 2026-12-21. Circle is dormant; [NOW.md](NOW.md) says what that means and what Krish still has to decide.
 
 This file is the map, not a second product specification. Use [docs/PRODUCT.md](docs/PRODUCT.md) for current product truth and [docs/DELIVERY_STATE.md](docs/DELIVERY_STATE.md) for the latest verified release evidence. [NOW.md](NOW.md) says where the product is right now and which of these files to read first.
 

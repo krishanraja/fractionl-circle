@@ -1,7 +1,7 @@
 ---
 repo: krishanraja/fractionl-circle
 product: Circle by Fractionl
-as_of: 2026-12-20
+as_of: 2026-12-21
 head: 2b59b06
 lifecycle: dormant
 production_url: https://circle.fractionl.ai
@@ -25,18 +25,18 @@ Circle's own buyer hypothesis is the fractional executive or independent operato
 - **One person and AI shipped a whole product.** Auth, row-level security, edge functions, voice transcription, contact ingestion with dedupe, an Android share target, DSAR export and erasure, and a public training pack for agents. `docs/DELIVERY_STATE.md` shows how each release was verified, with the gaps left in.
 - **The docs refuse to lie.** Two releases (#151, #154) shipped without a recorded deployment id and the state doc says so rather than backfilling. The training pack separates verified fact from commercial hypothesis from retired claim (`public/agent.json`, `claim_classes`). A buyer who has been sold AI certainty can see what honesty looks like in a build.
 - **Direction changed in the open.** `docs/_archive/` holds a relationship-to-revenue CRM vision (June 2026), the Path Room decisioning surface, the thesis-validation engine, and then the People, Ideas and You workspace that mounted the engine as one destination. Each pivot has a dated diagnosis. The story is what to build, what to stop, and how to tell the difference.
-- **The "dormant" label is itself the lesson.** Nothing has landed since 19 August 2026 and this file says so, next to the last verified state. A senior leader who runs on relationships knows the difference between a parked thing with its evidence intact and a live thing nobody can describe. Parked and honest beats live and vague.
+- **The "dormant" label is itself the lesson.** No feature work has landed since 19 August 2026 and this file says so, next to the last verified state. A senior leader who runs on relationships knows the difference between a parked thing with its evidence intact and a live thing nobody can describe. Parked and honest beats live and vague.
 
 Angle a writer can use: "the network tool I built for myself, and what it taught me about stopping": a personal-network product, built solo with AI, verified in production, left honestly parked. Objection it answers: "AI-built software is a demo that falls over." Here is one that ran, was verified route by route, and is still serving.
 
-## Where it is right now (as of 2026-12-20)
+## Where it is right now (as of 2026-12-21)
 
 <!-- north-star-state {"week_of": "2026-10-26", "week_target": 10, "current": null, "current_as_of": null, "current_source": null, "urgency": null, "urgency_reason": "paused by Krish"} --> **North Star number: paused.** Circle is dormant. If Krish wakes it, the ladder is redrawn from that week to 1,000 within three months.
 
-- **Lifecycle: dormant.** The last commit that touched the product is `5ac840e` on 2026-08-19 (PR #154). Every commit since touched only documentation, the canon block in `AGENTS.md`, the docs steward workflow, the repository-administration closeout hook, its settings entry and its workflow, and, on 2026-11-24, the Monday brief cron job and function in `supabase/` (#180, which switches a send off); none touched `src/` or pricing. There is no active roadmap. Nobody has said the product is retired; nobody has shipped to it either.
-- **Live.** `https://circle.fractionl.ai` answered 200 on 2026-09-07 for `/`, `/llms.txt` and `/agent.json`. The deployed CSS bundle carries the #154 front-door rules and the #151 brand asset references, so `main` at `5ac840e` is what is serving. Read-only readback; no Vercel deployment id was resolved.
+- **Lifecycle: dormant.** The last feature or layout change is `5ac840e` on 2026-08-19 (PR #154). The only later change in `src/` is `4cc75c0` on 2026-10-19 (PR #167), which put the company note on the public footer and the operator details on the legal pages. Every other commit since touched only documentation, the canon block in `AGENTS.md`, the docs steward workflow, the repository-administration closeout hook, its settings entry and its workflow, and, on 2026-11-24, the Monday brief cron job and function in `supabase/` (#180, which switches a send off); none touched pricing. There is no active roadmap. Nobody has said the product is retired; nobody has shipped to it either.
+- **Live.** `https://circle.fractionl.ai` answered 200 on 2026-12-21 for `/`, `/auth`, `/privacy`, `/terms`, `/llms.txt` and `/agent.json`, and the two training files match `main` byte for byte. On 2026-09-07 the deployed CSS bundle carried the #154 front-door rules and the #151 brand asset references, so `main` at `5ac840e` was serving then. Read-only readback; no Vercel deployment id was resolved.
 - **Last fully verified release:** PRs #146 and #147 (the unified People, Ideas and You workspace, 2026-08-11), with a production deployment id and route, recall, PWA and metadata readback recorded in `docs/DELIVERY_STATE.md`. #151 (brand) and #154 (front-door fit) are live by bundle readback but have no deployment id or full Release-procedure readback recorded.
-- **Built and live per code:** People (add from text, link, email or phone in a note, voice, photo, Android PWA share (the device-contact picker in `src/pathroom/hinge.ts` is not mounted); LinkedIn or CRM file import; Google and Microsoft connection entry points; browse, search and plain-English ask), Ideas (saved ideas, new idea, exact-run reopen, relevant saved people), You (profile, connections, reminders, appearance, privacy, account). Routes `/`, `/auth`, `/share-contact`, `/privacy`, `/terms` in `src/App.tsx`; `/preview/*` are unlinked fixtures. Detail: `docs/PRODUCT.md`.
+- **Built and live per code:** People (add from text, link, email or phone in a note, voice, photo, Android PWA share (the device-contact picker in `src/pathroom/HingeCircle.tsx` is not mounted); LinkedIn or CRM file import; Google and Microsoft connection entry points; browse, search and plain-English ask), Ideas (saved ideas, new idea, exact-run reopen, relevant saved people), You (profile, connections, reminders, appearance, privacy, account). Routes `/`, `/auth`, `/share-contact`, `/privacy`, `/terms` in `src/App.tsx`; `/preview/*` are unlinked fixtures. Detail: `docs/PRODUCT.md`.
 - **Pricing in code:** Free and Pro, Pro at $39 per month in `src/lib/tiers.ts`. The live checkout was not re-verified here. No trial is advertised, although the backend gives a new account a 14-day internal trialing status (`docs/PRODUCT.md`, Commercial catalogue).
 - **Known gaps, unchanged since 2026-08-16:** no native iOS share intake; provider-backed search and idea ranking have failed at runtime and fall back to grounded local recall; the Supabase migration history has older local-only rows; #154's own checks recorded 27 pre-existing TypeScript errors and 80 unit tests, against the 77 tests and clean `tsc` recorded for the #146/#147 head.
 - **Known doc-versus-source gap:** `supabase/functions/_shared/microsoftOauth.ts` still requests `Mail.Read` and `Mail.Send` although the product uses neither; `docs/microsoft-oauth-setup.md` now says so and says to remove them before publishing the connector.
@@ -44,18 +44,21 @@ Angle a writer can use: "the network tool I built for myself, and what it taught
 
 ## What changed recently
 
+- 2026-12-21 **Documents checked against source; one send is still scheduled** (this sweep). `README.md`, `AGENTS.md`, `AGENT_BRIEFING.md` and `DOCS.md` now say dormant at the top. The device-contact picker is in `src/pathroom/HingeCircle.tsx`; four documents pointed at a file that does not exist. This file also said nothing in `src/` had changed since August; #167 did. #180 stopped the Monday brief only: `supabase/cron_setup.sql` still schedules the Monday `cron-reengage` email and push reminder.
 - 2026-11-24 **The Monday brief is stopped in code while Circle is dormant** (PR #180, `2b59b06`). The commit body: `cron-warm-digest` "now returns without sending unless CIRCLE_MONDAY_BRIEF is set to 'on', and cron_setup.sql no longer schedules it. Takes effect when the function is deployed, or at once by running select cron.unschedule('cron-warm-digest'); in Circle's SQL editor." Ruling (Krish, 2026-11-24): stop the Circle Monday brief in code. Whether the function is deployed and the job unscheduled in production is not verified here. `src/` and pricing did not change.
 - 2026-11-24 **Canon block resynced, no product change** (PR #179, `3787e0c`). The block in `AGENTS.md` moved to canon release v2026.11.23.2. Only the text between the krish-canon markers changed.
 
 
 ## What is next and what is waiting on Krish
 
-- Next: nothing is scheduled while Circle is dormant. The next action is Krish's ruling on parked, retired or resuming (below); until then the steward only re-stamps this file.
+- Next: Krish says parked, retired or resuming. Done when the ruling is quoted here with its date and `lifecycle` matches it. Until then Circle stays dormant and no product work starts.
+- Waiting on Krish: should the Monday re-engagement reminder (`cron-reengage`) stop too? The 2026-11-24 ruling named the Monday brief only. To stop it at once, run `select cron.unschedule('cron-reengage');` in Circle's SQL editor. Done when `select jobname from cron.job;` lists neither `cron-reengage` nor `cron-warm-digest`. Neither was read in production here.
+- Waiting on Krish: the live site gives people addresses that receive no mail. `fractionl.ai` had no MX record on 2026-12-21, yet `src/components/legal/company.ts` shows `support@` and `privacy@fractionl.ai`, and `public/.well-known/security.txt` shows `security@`. Privacy and deletion requests sent there are lost. `docs/RoPA.md` and the unpublished `docs/privacy-policy.md` name the same dead address. Done when all four files name a mailbox that answers and the live pages show it. `SECURITY.md` already does.
 - There is no active roadmap. `docs/_archive/roadmap.md` is the only one in the repo and it is archived. This file does not invent one.
 - Waiting on Krish: is Circle parked, retired, or resuming? The lifecycle stays `dormant` until he says. If retired: `lifecycle: archived` here and a line in `AGENT_BRIEFING.md` and the truth files. If resuming: the first job is the full Release-procedure readback for #151 and #154 and a fresh `tsc` baseline.
 - Waiting on Krish: whether the public training pack (`public/llms.txt`, `public/agent.json`) should say the product is in maintenance. Today it describes the live product accurately and says nothing about cadence. The steward did not add that claim.
 - Optional cleanup, code not docs: `scripts/check-docs.mjs` still excludes `AUDIT_` and `NON_FUNCTIONAL_AUDIT_REPORT` root paths from its placeholder scan. Harmless now the files live under `docs/_archive/`, which is already excluded.
-- North Star check (2026-10-23): holds.
+- North Star check (2026-12-21): holds.
 
 ## Read next
 

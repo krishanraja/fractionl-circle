@@ -1,6 +1,8 @@
 # Circle by Fractionl: agent briefing
 
-Verified against the active product: 2026-08-16.
+Verified against the active product: 2026-08-16. No feature has changed since 2026-08-19; the last change in `src/` is the company note and legal text of 2026-10-19 (#167).
+
+**Status: dormant.** The site is live and the facts below describe it, but nobody is developing it. Do not run marketing or sales for Circle until [NOW.md](NOW.md) says it is resuming.
 
 This is the fast-start briefing for an autonomous agent. Read [docs/PRODUCT.md](docs/PRODUCT.md) for product truth and [docs/MARKETING_AND_SALES.md](docs/MARKETING_AND_SALES.md) before creating marketing or sales material. Release claims require evidence from [docs/DELIVERY_STATE.md](docs/DELIVERY_STATE.md).
 
