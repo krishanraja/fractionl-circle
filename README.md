@@ -4,7 +4,11 @@ Circle remembers the people you meet, helps you think through business ideas, an
 
 Live product: [circle.fractionl.ai](https://circle.fractionl.ai)
 
-Last reviewed: 2026-09-09.
+> **Status: dormant.** Nothing in `src/` has changed since 19 August 2026. The site still serves and there is no active roadmap. Krish has not yet said whether Circle is parked, retired or resuming; [NOW.md](NOW.md) holds that open decision and what each answer sets in motion. Do not start feature work until it is answered.
+>
+> If Circle wakes, the outcome is **useful recalls a week**: people who save someone and later act on that same person. [docs/NORTH_STAR.md](docs/NORTH_STAR.md) holds the aim, and its number is paused until then.
+
+Last reviewed: 2026-12-21.
 
 ## The user flow
 

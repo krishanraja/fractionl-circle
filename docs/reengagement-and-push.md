@@ -1,13 +1,15 @@
 # Re-engagement and web push
 
-Last verified against the deployed design on 2026-08-16.
+Last verified against the deployed design on 2026-08-16. Checked against source on 2026-12-21; the live schedule was not read.
+
+**While Circle is dormant this reminder is still switched on in code.** Pull request #180 (2026-11-24) stopped the Monday brief (`cron-warm-digest`) only. `supabase/cron_setup.sql` still schedules `cron-reengage`, and the function has no dormant switch. Whether it also stops is Krish's decision, recorded in [NOW.md](../NOW.md).
 
 Circle sends a reminder only when a person the user saved has gone quiet. It
 does not surface retired Plan or thesis concepts.
 
 ## Active flow
 
-`cron-reengage` runs at 15:00 UTC each Monday, after the warm digest. It:
+`cron-reengage` is scheduled for 15:00 UTC each Monday. It:
 
 1. Finds onboarded users whose last activity was 5 to 21 days ago.
 2. Counts saved people with a recorded interaction older than 30 days.

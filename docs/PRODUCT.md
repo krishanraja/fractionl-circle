@@ -69,7 +69,7 @@ The interface says `idea`, `plan`, `people`, and `details`; database and functio
 
 The user sees editable fields and taps `Save person` once. If parsing fails, Circle keeps the raw input and asks only for the missing name. If meeting context fails after the person saves, the interface says the person is saved and reports only the unsaved detail.
 
-iOS does not yet ship an Apple Shortcut. Current iOS paths are paste, voice, and in-app photo. A device-contact picker exists in `src/pathroom/hinge.ts` but is not mounted in the active add flow. Never place a long-lived Supabase token in a Shortcut or URL.
+iOS does not yet ship an Apple Shortcut. Current iOS paths are paste, voice, and in-app photo. A device-contact picker exists in `src/pathroom/HingeCircle.tsx` but is not mounted in the active add flow. Never place a long-lived Supabase token in a Shortcut or URL.
 
 ### Find someone
 
@@ -138,7 +138,7 @@ Core trust rules:
 - `src/components/circle/CircleBrand.tsx` owns the responsive Circle and Fractionl lockups; `public/brand/` owns the approved wordmark and icon artwork.
 - `src/pathroom/circle-system.css` owns the shared visual tokens. `circle-workspace.css` owns only workspace layout. Existing deep-flow styles read the same tokens.
 
-`HingeCircle.tsx`, its test, and historical mocks remain for traceability but are not mounted. Its device-contact-picker path (`src/pathroom/hinge.ts`) is not part of the active add flow in `src/components/circle/AddToCircleSheet.tsx`. Do not delete or rebuild the existing ingestion, idea, settings, connector, or data-pipeline systems merely because the shell changed.
+`HingeCircle.tsx`, its test, and historical mocks remain for traceability but are not mounted. The device-contact picker it contains is not part of the active add flow in `src/components/circle/AddToCircleSheet.tsx`. Do not delete or rebuild the existing ingestion, idea, settings, connector, or data-pipeline systems merely because the shell changed.
 
 ## Commercial catalogue
 
