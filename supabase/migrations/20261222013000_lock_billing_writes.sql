@@ -1,11 +1,5 @@
--- Only trusted server code may move credits or change a subscription.
---
--- 20260701130000_credits.sql revoked the credit functions from `public` alone.
--- Supabase also grants execute on every new function to `anon` and
--- `authenticated` by name, and those grants stayed. In production, two policies
--- named "Service role can manage ..." (in no migration) also applied to every
--- role. Together, anyone holding the public key could grant credits or rewrite
--- a subscription.
+-- Billing permissions, stated in full: credits and subscriptions are written by
+-- service_role; a signed-in user reads their own row.
 --
 -- Changes permissions only: no row is read, written or removed. Safe to run twice.
 
@@ -30,7 +24,7 @@ create policy "Users can view own subscription"
   on public.subscriptions for select using (auth.uid() = user_id);
 revoke insert, update, delete, truncate on public.subscriptions from anon, authenticated;
 
--- 3. Usage: the own-row policies in 20260324000001 stay; the open one goes.
+-- 3. Usage: the own-row policies in 20260324000001 stay.
 drop policy if exists "Service role can manage usage" on public.usage_tracking;
 create policy "Service role can manage usage"
   on public.usage_tracking for all to service_role using (true) with check (true);

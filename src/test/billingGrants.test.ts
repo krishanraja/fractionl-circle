@@ -26,7 +26,7 @@ function executors(fn: string): string[] {
   for (const s of statements) {
     if (!created && new RegExp(`^create (or replace )?function (public\\.)?${fn}\\b`, 'i').test(s)) {
       created = true;
-      // Postgres grants to public; Supabase's default privileges add the rest by name.
+      // What a new function starts with on Supabase.
       [...CLIENT_ROLES, 'service_role'].forEach((r) => roles.add(r));
     }
     const m = s.match(new RegExp(`^(grant|revoke) .*on function (?:public\\.)?${fn}\\b.*\\) (?:to|from) (.+)$`, 'i'));
