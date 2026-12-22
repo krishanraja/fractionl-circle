@@ -45,7 +45,7 @@ Angle a writer can use: "the network tool I built for myself, and what it taught
 
 ## What changed recently
 
-- 2026-12-22 **One database migration was added.** It waits for Krish; no product code changed.
+- 2026-12-22 **One database migration was added and applied**, with Krish's yes. `20261222013000_lock_billing_writes.sql` changes permissions only; it was read back the same day. No product code changed.
 - 2026-12-21 **Documents checked against source; one send is still scheduled** (this sweep). `README.md`, `AGENTS.md`, `AGENT_BRIEFING.md` and `DOCS.md` now say dormant at the top. The device-contact picker is in `src/pathroom/HingeCircle.tsx`; four documents pointed at a file that does not exist. This file also said nothing in `src/` had changed since August; #167 did. #180 stopped the Monday brief only: `supabase/cron_setup.sql` still schedules the Monday `cron-reengage` email and push reminder.
 - 2026-11-24 **The Monday brief is stopped in code while Circle is dormant** (PR #180, `2b59b06`). The commit body: `cron-warm-digest` "now returns without sending unless CIRCLE_MONDAY_BRIEF is set to 'on', and cron_setup.sql no longer schedules it. Takes effect when the function is deployed, or at once by running select cron.unschedule('cron-warm-digest'); in Circle's SQL editor." Ruling (Krish, 2026-11-24): stop the Circle Monday brief in code. Whether the function is deployed and the job unscheduled in production is not verified here. `src/` and pricing did not change.
 - 2026-11-24 **Canon block resynced, no product change** (PR #179, `3787e0c`). The block in `AGENTS.md` moved to canon release v2026.11.23.2. Only the text between the krish-canon markers changed.
@@ -53,7 +53,6 @@ Angle a writer can use: "the network tool I built for myself, and what it taught
 
 ## What is next and what is waiting on Krish
 
-- Next (2026-12-22): Krish applies the waiting database migration. Done when it finishes without an error.
 - Waiting on Krish (open since 2026-12-21, still open 2026-12-22): should the Monday re-engagement reminder (`cron-reengage`) stop too? The 2026-11-24 ruling named the Monday brief only. To stop it at once, run `select cron.unschedule('cron-reengage');` in Circle's SQL editor. Done when `select jobname from cron.job;` lists neither `cron-reengage` nor `cron-warm-digest`. Neither was read in production here.
 - Waiting on Krish: the live site gives people addresses that receive no mail. `fractionl.ai` had no MX record on 2026-12-21, yet `src/components/legal/company.ts` shows `support@` and `privacy@fractionl.ai`, and `public/.well-known/security.txt` shows `security@`. Privacy and deletion requests sent there are lost. `docs/RoPA.md` and the unpublished `docs/privacy-policy.md` name the same dead address. Done when all four files name a mailbox that answers and the live pages show it. `SECURITY.md` already does.
 - There is no active roadmap. `docs/_archive/roadmap.md` is the only one in the repo and it is archived. This file does not invent one.
