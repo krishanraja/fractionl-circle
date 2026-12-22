@@ -1,0 +1,4 @@
+Status: A migration that stops the public key granting credits or changing subscriptions is on main (`supabase/migrations/20261222013000_lock_billing_writes.sql`) and has not been applied to production, so production is still open. Circle stays dormant; no product code changed.
+Changed: **Billing permissions close in the next migration.** The credit functions were revoked from `public` but not from the two roles Supabase grants by name, and two open policies sat in production outside any migration. `src/test/billingGrants.test.ts` fails if either comes back.
+Next: Krish runs `supabase/migrations/20261222013000_lock_billing_writes.sql` in Circle's SQL editor. Done when `select has_function_privilege('anon', 'public.grant_credits(uuid,int,text,text,text)', 'execute');` answers false.
+North Star check (2026-12-22): holds.

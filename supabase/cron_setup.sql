@@ -154,7 +154,7 @@ select cron.schedule(
 );
 
 -- ---------------------------------------------------------------------------
--- Sanity check. Expected: six rows.
+-- Sanity check. Expected: five rows.
 -- ---------------------------------------------------------------------------
 -- select jobname, schedule, active from cron.job where jobname like 'cron-%' or jobname = 'compute-warmth';
 
