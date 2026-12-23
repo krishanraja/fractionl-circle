@@ -1,8 +1,8 @@
 ---
 repo: krishanraja/fractionl-circle
 product: Circle by Fractionl
-as_of: 2026-12-22
-head: e9c9b95
+as_of: 2026-12-23
+head: 6026056
 lifecycle: dormant
 production_url: https://circle.fractionl.ai
 state_doc: docs/DELIVERY_STATE.md
@@ -29,11 +29,11 @@ Circle's own buyer hypothesis is the fractional executive or independent operato
 
 Angle a writer can use: "the network tool I built for myself, and what it taught me about stopping": a personal-network product, built solo with AI, verified in production, left honestly parked. Objection it answers: "AI-built software is a demo that falls over." Here is one that ran, was verified route by route, and is still serving.
 
-## Where it is right now (as of 2026-12-22)
+## Where it is right now (as of 2026-12-23)
 
 <!-- north-star-state {"week_of": "2026-10-26", "week_target": 10, "current": null, "current_as_of": null, "current_source": null, "urgency": null, "urgency_reason": "paused by Krish"} --> **North Star number: paused.** Circle is dormant. If Krish wakes it, the ladder is redrawn from that week to 1,000 within three months.
 
-- One database migration is on main and waits for Krish. Circle stays dormant; no product code changed. (2026-12-22)
+- One database migration is on main and applied (2026-12-22, #184). Circle stays dormant; no product code changed.
 - **Lifecycle: dormant.** The last feature or layout change is `5ac840e` on 2026-08-19 (PR #154). The only later change in `src/` is `4cc75c0` on 2026-10-19 (PR #167), which put the company note on the public footer and the operator details on the legal pages. Every other commit since touched only documentation, the canon block in `AGENTS.md`, the docs steward workflow, the repository-administration closeout hook, its settings entry and its workflow, and, on 2026-11-24, the Monday brief cron job and function in `supabase/` (#180, which switches a send off); none touched pricing. There is no active roadmap. Nobody has said the product is retired; nobody has shipped to it either.
 - **Live.** `https://circle.fractionl.ai` answered 200 on 2026-12-21 for `/`, `/auth`, `/privacy`, `/terms`, `/llms.txt` and `/agent.json`, and the two training files match `main` byte for byte. On 2026-09-07 the deployed CSS bundle carried the #154 front-door rules and the #151 brand asset references, so `main` at `5ac840e` was serving then. Read-only readback; no Vercel deployment id was resolved.
 - **Last fully verified release:** PRs #146 and #147 (the unified People, Ideas and You workspace, 2026-08-11), with a production deployment id and route, recall, PWA and metadata readback recorded in `docs/DELIVERY_STATE.md`. #151 (brand) and #154 (front-door fit) are live by bundle readback but have no deployment id or full Release-procedure readback recorded.
@@ -53,7 +53,8 @@ Angle a writer can use: "the network tool I built for myself, and what it taught
 
 ## What is next and what is waiting on Krish
 
-- Waiting on Krish (open since 2026-12-21, still open 2026-12-22): should the Monday re-engagement reminder (`cron-reengage`) stop too? The 2026-11-24 ruling named the Monday brief only. To stop it at once, run `select cron.unschedule('cron-reengage');` in Circle's SQL editor. Done when `select jobname from cron.job;` lists neither `cron-reengage` nor `cron-warm-digest`. Neither was read in production here.
+- Next (2026-12-23): Krish answers the open question below on whether `cron-reengage` stops too; nothing else moves until he does.
+- Waiting on Krish (open since 2026-12-21, still open 2026-12-23): should the Monday re-engagement reminder (`cron-reengage`) stop too? The 2026-11-24 ruling named the Monday brief only. To stop it at once, run `select cron.unschedule('cron-reengage');` in Circle's SQL editor. Done when `select jobname from cron.job;` lists neither `cron-reengage` nor `cron-warm-digest`. Neither was read in production here.
 - Waiting on Krish: the live site gives people addresses that receive no mail. `fractionl.ai` had no MX record on 2026-12-21, yet `src/components/legal/company.ts` shows `support@` and `privacy@fractionl.ai`, and `public/.well-known/security.txt` shows `security@`. Privacy and deletion requests sent there are lost. `docs/RoPA.md` and the unpublished `docs/privacy-policy.md` name the same dead address. Done when all four files name a mailbox that answers and the live pages show it. `SECURITY.md` already does.
 - There is no active roadmap. `docs/_archive/roadmap.md` is the only one in the repo and it is archived. This file does not invent one.
 - Waiting on Krish: is Circle parked, retired, or resuming? The lifecycle stays `dormant` until he says. If retired: `lifecycle: archived` here and a line in `AGENT_BRIEFING.md` and the truth files. If resuming: the first job is the full Release-procedure readback for #151 and #154 and a fresh `tsc` baseline.
