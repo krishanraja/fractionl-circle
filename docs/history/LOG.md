@@ -5,6 +5,10 @@ NOW.md) and by humans doing the same job by hand. Nothing in this file
 describes current behaviour; NOW.md and the state doc do. This repo's archive
 is `docs/_archive/`; this log indexes it. `docs/history/` holds only this file.
 
+## 2026-12-24
+
+- stamped at `6026056`: no non-steward commits since. `NOW.md` `as_of` moved to 2026-12-24. Audit fix: the "Where it is right now" bullet on the 2026-12-22 billing migration (#184) was removed because it duplicated the "What changed recently" bullet of the same date; nothing was lost.
+
 ## 2026-12-19
 
 - rolled from NOW.md: 2026-11-18 **Canon block resynced, no product change** (PR #177, `bf60227`). The block in `AGENTS.md` moved to canon release v2026.11.15.2 again. Only the text between the krish-canon markers changed; `src/`, Supabase and pricing did not, and the lifecycle stays `dormant`.
