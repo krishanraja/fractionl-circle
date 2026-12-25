@@ -5,6 +5,12 @@ NOW.md) and by humans doing the same job by hand. Nothing in this file
 describes current behaviour; NOW.md and the state doc do. This repo's archive
 is `docs/_archive/`; this log indexes it. `docs/history/` holds only this file.
 
+## 2026-12-25
+
+- rolled from NOW.md: 2026-11-24 **The Monday brief is stopped in code while Circle is dormant** (PR #180, `2b59b06`). The commit body: `cron-warm-digest` "now returns without sending unless CIRCLE_MONDAY_BRIEF is set to 'on', and cron_setup.sql no longer schedules it. Takes effect when the function is deployed, or at once by running select cron.unschedule('cron-warm-digest'); in Circle's SQL editor." Ruling (Krish, 2026-11-24): stop the Circle Monday brief in code. Whether the function is deployed and the job unscheduled in production is not verified here. `src/` and pricing did not change.
+- rolled from NOW.md: 2026-11-24 **Canon block resynced, no product change** (PR #179, `3787e0c`). The block in `AGENTS.md` moved to canon release v2026.11.23.2. Only the text between the krish-canon markers changed.
+- stamped at `6026056`: no non-steward commits since. `NOW.md` `as_of` moved to 2026-12-25. Audit fix: the two bullets older than 30 days (2026-11-24) rolled here.
+
 ## 2026-12-24
 
 - stamped at `6026056`: no non-steward commits since. `NOW.md` `as_of` moved to 2026-12-24. Audit fix: the "Where it is right now" bullet on the 2026-12-22 billing migration (#184) was removed because it duplicated the "What changed recently" bullet of the same date; nothing was lost.
