@@ -5,6 +5,10 @@ NOW.md) and by humans doing the same job by hand. Nothing in this file
 describes current behaviour; NOW.md and the state doc do. This repo's archive
 is `docs/_archive/`; this log indexes it. `docs/history/` holds only this file.
 
+## 2026-12-31
+
+- stamped at `6026056`: no non-steward commits since. `NOW.md` `as_of` moved to 2026-12-31. The audit's one finding (North Star check dated 2026-12-22, over the 7 day limit) was left again: only a session that re-read the North Star can re-date it, and the steward never writes `holds`.
+
 ## 2026-12-30
 
 - stamped at `6026056`: no non-steward commits since. `NOW.md` `as_of` moved to 2026-12-30. The audit's one finding (North Star check dated 2026-12-22, over the 7 day limit) was left: only a session that re-read the North Star can re-date it, and the steward never writes `holds`.
